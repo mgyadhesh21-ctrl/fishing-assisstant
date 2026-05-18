@@ -1,0 +1,16 @@
+{
+    "name": "Fishing Assistant",
+    "short_name": "FishAssist",
+    "description": "Voice-enabled fishing assistant in Tamil & English",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#0f2027",
+    "theme_color": "#4ecdc4",
+    "icons": [
+        {
+            "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxOTIiIGhlaWdodD0iMTkyIiBmaWxsPSIjNGVjZGM0Ii8+CjxwYXRoIGQ9Ik0xMjEgMTI1QzEyMSAxMjUgMTM1IDEzNSAxMzUgMTM1QzEzNSAxMzUgMTQ1IDEyNSAxNDUgMTI1TDEzNSAxMTVDMTM1IDExNSAxMjEgMTI1IDEyMSAxMjVaIiBmaWxsPSJ3aGl0ZSIvPgo8L3N2Zz4K",
+            "sizes": "192x192",
+            "type": "image/svg+xml"
+        }
+    ]
+}

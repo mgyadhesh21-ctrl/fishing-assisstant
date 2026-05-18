@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fishing Assistant - மீன் பிடி உதவி</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1><i class="fas fa-fish"></i> Fishing Assistant <i class="fa-solid fa-anchor"></i></i></h1>
+            <p>மீன் பிடி உதவி - Voice Enabled</p>
+        </header>
+
+        <!-- Language Toggle -->
+        <div class="language-toggle">
+            <button id="langBtn" class="lang-btn active" data-lang="en">
+                <span>🇬🇧 English</span>
+            </button>
+            <button id="langBtn" class="lang-btn" data-lang="ta">
+                <span>🇮🇳 தமிழ்</span>
+            </button>
+        </div>
+
+        <!-- Voice Controls -->
+        <div class="voice-controls">
+            <button id="startBtn" class="voice-btn primary">
+                <i class="fas fa-microphone"></i> Start Listening
+            </button>
+            <button id="stopBtn" class="voice-btn secondary" style="display: none;">
+                <i class="fas fa-stop"></i> Stop
+            </button>
+            <div id="listeningIndicator" class="listening" style="display: none;">
+                <div class="pulse"></div>
+                <span>Listening...</span>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <main>
+            <!-- Weather Card -->
+            <div class="card weather-card">
+                <h3><i class="fas fa-cloud-sun"></i> Weather</h3>
+                <div id="weatherInfo">Click mic to get weather</div>
+            </div>
+
+            <!-- Tide Card -->
+            <div class="card tide-card">
+                <h3><i class="fas fa-water"></i> Tide Times</h3>
+                <div id="tideInfo">Ask about tides</div>
+            </div>
+
+            <!-- Fishing Tips -->
+            <div class="card tips-card">
+                <h3><i class="fas fa-lightbulb"></i> Fishing Tips</h3>
+                <div id="tipsContent">
+                    <p>Tap microphone and say: "best time to fish" or "மீன் பிடிக்க சிறந்த நேரம்"</p>
+                </div>
+            </div>
+
+            <!-- Quick Commands -->
+            <div class="quick-commands">
+                <h4>Quick Commands:</h4>
+                <div class="commands-grid">
+                    <button class="cmd-btn" data-command="weather">🌤️ Weather</button>
+                    <button class="cmd-btn" data-command="tides">🌊 Tides</button>
+                    <button class="cmd-btn" data-command="tips">💡 Tips</button>
+                    <button class="cmd-btn" data-command="besttime">⏰ Best Time</button>
+                </div>
+            </div>
+        </main>
+
+        <!-- Response Display -->
+        <div id="responseBox" class="response-box" style="display: none;">
+            <i class="fas fa-robot"></i>
+            <div id="responseText"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
